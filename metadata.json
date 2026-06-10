@@ -1,0 +1,6 @@
+{
+  "name": "Python Scraper and Telegram Deal Poster Tool",
+  "description": "An interactive utility to generate, customize, and preview high-speed Python web scraping scripts and Telegram deal marketing posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
